@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/*.txt
+data/*.csv
+data/*.zip
+data/individual+household+electric+power+consumption/
+.DS_Store
+Thumbs.db

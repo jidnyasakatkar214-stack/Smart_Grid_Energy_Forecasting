@@ -1,0 +1,5 @@
+load_regime,n_hours,Ridge_rmse,RandomForest_rmse,HistGradientBoosting_rmse
+0,888,0.0097,0.0246,0.03
+1,3501,0.0126,0.0219,0.0211
+2,144,0.0094,0.0188,0.0149
+3,2280,0.02,0.0165,0.0144

@@ -1,0 +1,4 @@
+algorithm,n_clusters_found,noise_points,silhouette,calinski_harabasz,davies_bouldin,unique_labels_count
+KMeans,4,0,0.1358,257.11,1.9183,4
+GMM,4,0,-0.0104,95.12,3.3872,4
+DBSCAN,2,312,0.1495,7.02,1.3144,3
