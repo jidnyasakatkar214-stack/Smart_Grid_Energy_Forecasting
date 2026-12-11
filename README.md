@@ -19,3 +19,17 @@ End-to-end Python pipeline for discovering daily household electricity load regi
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
+3. Run the end-to-end pipeline:
+   ```bash
+   python main.py
+   ```
+
+## Generated Outputs
+
+- `outputs/clustering_metrics.csv` — Cluster evaluation metrics across algorithms
+- `outputs/daily_load_regimes.png` — Average 24-hour load curves by regime
+- `outputs/regime_embedding_2d.png` — 2D projection of daily load profiles colored by regime
+- `outputs/forecasting_metrics.csv` — Overall test set RMSE, MAE, and $R^2$ by model
+- `outputs/forecast_vs_actual_sample.png` — Sample hourly forecast vs. actual load curve
+- `outputs/regime_rmse_breakdown.csv` & `outputs/rmse_by_regime.png` — Forecast RMSE broken down by load regime
